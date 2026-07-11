@@ -1,5 +1,7 @@
 # EasyMosaic
 
+Ceci est  projet personnel dans lequel je documente mes recherches et reflexions.
+
 Ce dossier découvre comment nous pourrion répondre à la problématique suivante : 
 
 Quand une caméra est posée sur une monture équatoriale, nous pourrions aimer le fait de pouvoir mettre la caméra sur un petit moteur, afin de pouvoir faire pivoter le boitier sur un axe entre chaques pauses. En particulier, cet outil sera particulièrement intéréssant avec des focales moyennes (70-400mm). L'idée d'avoir un moteur dédié trouve son intérêt dans le fait que cela peut permettre de faire des pauses longues classiques en ciel profond sur l'objet avec une autre caméra en parallèle. C'est une manière de pouvoir tirer plus de clichés des belles nuits.
